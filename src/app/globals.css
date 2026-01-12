@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --background: #0a0e14;
+    --foreground: #f8f9fa;
+    --font-heading: 'Outfit', sans-serif;
+    --font-body: 'Inter', sans-serif;
+}
+
+@layer base {
+    body {
+        @apply bg-background text-foreground;
+        background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+        background-size: 30px 30px;
+    }
+}
+
+@layer components {
+    .glass-card {
+        @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-xl transition-all duration-300;
+    }
+
+    .engineering-gradient {
+        @apply bg-gradient-to-r from-engineering-blue to-blue-500;
+    }
+
+    .text-stroke {
+        -webkit-text-stroke: 1px rgba(255, 255, 255, 0.1);
+        color: transparent;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
